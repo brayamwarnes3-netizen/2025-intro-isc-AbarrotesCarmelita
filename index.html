@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Inventarios</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Sistema de Inventarios</h1>
+        </header>
+
+        <!-- FORMULARIO -->
+        <section class="form-section">
+            <input type="text" id="itemInput" placeholder="Nombre del producto" required>
+            <input type="number" id="cantidadInput" placeholder="Cantidad" required>
+            <input type="number" id="precioInput" placeholder="Precio" required>
+            <input type="date" id="caducidadInput" required>
+
+            <button id="agregarBtn" onclick="agregaritem()">Agregar</button>
+            <button id="cancelarBtn" style="display:none;" onclick="cancelarEdicion()">Cancelar</button>
+        </section>
+
+        <!-- MENSAJE SIN ITEMS -->
+        <p id="msgVacio" class="msg-vacio">No hay items en el inventario.</p>
+
+        <!-- TABLA -->
+        <table id="tablaItems" class="tabla-items">
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Cantidad</th>
+                    <th>Precio</th>
+                    <th>Caducidad</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="listaItems"></tbody>
+        </table>
+
+        <!-- ALERTA DE CADUCIDAD SEMANAL -->
+        <div id="alertaSemana" class="alerta-semana" style="display:none;">
+            <h3>⚠ Productos que caducan esta semana</h3>
+            <ul id="listaSemana"></ul>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+/* =======================
+    ESTILO GENERAL
+======================= */
+body {
+    font-family: system-ui, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* =======================
+    CONTENEDOR PRINCIPAL
+======================= */
+.container {
+    width: 95%;
+    max-width: 850px;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+/* =======================
+    HEADER
+======================= */
+header h1 {
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* =======================
+    FORMULARIO
+======================= */
+.form-section input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.form-section button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    margin-right: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#agregarBtn {
+    background-color: #2d6cdf;
+    color: white;
+}
+
+#agregarBtn:hover {
+    background-color: #1d4fb8;
+}
+
+#cancelarBtn {
+    background-color: #b92e2e;
+    color: white;
+}
+
+#cancelarBtn:hover {
+    background-color: #8a1c1c;
+}
+
+/* =======================
+    MENSAJE VACÍO
+======================= */
+.msg-vacio {
+    text-align: center;
+    color: #777;
+    margin-top: 20px;
+}
+
+/* =======================
+        TABLA
+======================= */
+.tabla-items {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    display: none; /* oculta hasta que haya items */
+}
+
+.tabla-items th,
+.tabla-items td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabla-items th {
+    background: #f0f0f0;
+    font-weight: 600;
+}
+
+.tabla-items tr:nth-child(even) {
+    background: #fafafa;
+}
+
+.btn-tabla {
+    padding: 6px 12px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+.btn-editar {
+    background-color: #2d9d64;
+    color: white;
+}
+
+.btn-eliminar {
+    background-color: #c03434;
+    color: white;
+}
+
+.btn-editar:hover { background-color: #207549; }
+.btn-eliminar:hover { background-color: #8a2424; }
+
+/* =======================
+    ALERTA SEMANA
+======================= */
+.alerta-semana {
+    margin-top: 25px;
+    background: #fffbe5;
+    padding: 18px;
+    border-left: 6px solid #d9aa00;
+    border-radius: 8px;
+}
+
+.alerta-semana h3 {
+    margin: 0 0 10px 0;
+    color: #7f6600;
+}
